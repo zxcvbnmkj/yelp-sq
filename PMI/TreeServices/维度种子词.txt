@@ -1,0 +1,16 @@
+Tangibles = ["equipment", "truck", "mower", "motor", "rake", "staff", "worker", "arborist", "landscaper",
+                 "serviceman", "appearance", "ratingstated", "star", "yelp", "review"]
+有形性：[“设备”、“卡车”、“割草机”、“电机”、“耙子”、“工作人员”、“工人”、“树艺师”、“园艺师”，
+“军人”、“外表”、“评级声明”、“明星”、“尖叫”、“评论”]
+
+
+Reliability = ["punctual", "emergency", "reliable", "quality", "history", "invoice", "bill",
+                   "contract"]
+
+Responsiveness = ["hire", "maintenance", "delivery", "inspection", "seeding", "fertilizer", "spraying",
+                      "irrigation", "pruning", "lawn", "yard", "cutting", "removal", "pest",
+                      "wasp", "ant", "moving", "furniture"]
+Assurance = ["trust", "relax", "service", "courteous", "warranty", "professional", "dishonest", "disrespectful",
+                 "trespass"]
+Empathy = ["appeal", "care", "anticipation", "word", "call", "refund", "complaint",
+               "grateful", "recommendation", "miscommunication"]

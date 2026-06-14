@@ -1,0 +1,67 @@
+# 有形性 (Tangibles)
+tangibles = [
+    'driver', 'vehicle',  'transportation', 'limo',
+    'bus', 'shuttle', 'car', 'ticket',
+    'station', 'clean', 'lot','cab','taxi','uber','airport','concourse','shuttle','restaurant','plane','gate','hotel',
+    'vehicle','limousine','streetcar','ferry','trolley','megabus','train','amtrak', 'subway',  'rail', 'transit','truck',
+    'ratingstated', 'star', 'yelp', 'review'
+]
+有形资产=[
+“司机”、“车辆”、“服务”、“运输”、“豪华轿车”，
+“巴士”、“班车”、“汽车”、“接送”、“预订”、“门票”，
+“车站”、“行程”、“清洁”、“地块”、“区域”
+]
+
+# 可靠性 (Reliability)
+reliability = [
+    'arrival', 'promise', 'ride',
+    'flight', 'pickup',  'confirm', 'cancel', 'schedule',
+    'reservation', 'delay', 'refund' ,'arrive','rental', 'transportation','traffic','hire',
+    'punctual', 'emergency', 'reliable', 'quality', 'history', 'invoice', 'bill','contract'
+]
+
+“到达”、“准时”、“服务”、“承诺”、“乘车”，
+“航班”、“接送”、“旅行”、“确认”、“取消”、“日程安排”，
+“预订”、“延迟”、“退款”、“良好”、“到达”、“保留”、“退还”、“运输”、“交通”、“火灾”，
+“准时”、“紧急”、“可靠”、“质量”、“历史”、“发票”、“账单”、“合同”
+
+# 响应性 (Responsiveness)
+responsiveness = [
+    'call', 'help', 'assist', 'answer', 'request', 'support',
+    'quick', 'wait', 'customer', 'need', 'find', 'respond',
+    'make', 'fix','reservation','trip','dispatch','pickup','baggage','travel', 'trip','transportation','drive',
+    'visit','freight',
+    'hire', 'service',''maintenance', 'delivery', 'inspection',
+]
+
+“呼叫”、“帮助”、“协助”、“应答”、“请求”、“支持”，
+“快速”、“等待”、“客户”、“需要”、“查找”、“响应”，
+“制造”、“修复”、“保留”、“运输”、“调用”、“调度”、“拾取”、“打包”、“旅行”、“出行”、“交通”、“驾驶”，
+“参观”、“货运”，
+“租用”、“服务”、“维护”、“交付”、“检查”，
+
+# 保证性 (Assurance)
+assurance = [
+    'driver', 'experience', 'expert', 'safe',
+    'confidence', 'staff',
+    'security', 'reliable', 'well', 'area', 'cancel','swamp',
+    'trust', 'relax', 'service', 'courteous', 'warranty', 'professional', 'dishonest', 'disrespectful','trespass','perfect',
+    'unprofessional'
+]
+“驾驶员”、“经验”、“专家”、“安全”，
+“自信”、“员工”、“友好”、“知识”、“公司”，
+“安全”、“可靠”、“良好”、“区域”、“取消”、“警告”，
+“信任”、“放松”、“服务”、“礼貌”、“保修”、“专业”、“不诚实”、“无礼”、“尊重”、“完美”
+# 移情性 (Empathy)
+empathy = [
+    'customer', 'friendly', 'helpful', 'care', 'nice', 'good',
+    'respect', 'attention', 'person', 'ask', 'recommend',
+    'listen', 'want', 'understand', 'support','passenger', 'ride','crew',
+    'appeal', 'care', 'anticipation', 'word', 'call', 'refund', 'complaint','grateful', 'recommendation', 'miscommunication',
+    'well'
+]
+“客户”、“友好”、“乐于助人”、“关心”、“不错”、“良好”，
+“尊重”、“关注”、“人”、“问”、“推荐”，
+“倾听”、“想要”、“理解”、“支持”、“乘客”、“乘坐”、“欢呼”，
+“上诉”、“关怀”、“期待”、“言语”、“电话”、“退款”、“投诉”、“严厉”、“推荐”、“沟通不畅”，
+“友好”

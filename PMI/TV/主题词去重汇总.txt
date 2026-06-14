@@ -1,0 +1,7 @@
+0,"['service', 'customer', 'call', 'payment', 'cancel', 'contract', 'bill', 'pay', 'phone', 'get']"
+1,"['comcast', 'xfinity', 'verizon', 'modem', 'internet', 'cable', 'channel']"
+2,"[ 'iphone', 'att','store', 'sim',  'plan']"
+3,"['provider',   'router',  'wifi', 'technician', 'centurylink']"
+4,"['charter','dvr','tv']"
+5,"['spectrum','switch', 'frontier']"
+6,"['directtv', 'directv', 'direct', 'dish']"

@@ -1,0 +1,7 @@
+1，训练集宏接近90，测试集只有40
+（1）开启shuffle【无用】
+
+
+
+关键词是： ['quote', 'oak', 'pete', 'reputable', 'hand', 'yard', 'equipment', 'damage', 'home', 'bay', 'foot', 'neighbor', 'arbour', 'friend', 'heavy', 'recommend', 'large', 'inaccessible', 'minimal', 'roof', 'tree', 'told', 'edge', 'left', 'ron', 'good', 'considered', 'front', 'work', 'crane']
+关键词是： ['edge', 'ron', 'neighbor', 'recommend', 'heavy', 'tree', 'inaccessible', 'told', 'foot', 'front', 'equipment', 'quote', 'damage', 'arbour', 'friend', 'yard', 'large', 'left', 'hand', 'home', 'bay', 'crane', 'minimal', 'pete', 'considered', 'good', 'reputable', 'oak', 'work', 'roof']

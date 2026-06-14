@@ -1,0 +1,5 @@
+#0.26及以上版本会出错
+#from huggingface_hub import HfApi, HfFolder, Repository, hf_hub_url, cached_download
+huggingface_hub==0.25.2
+#pydantic需要<2.0.0，以下版本是v1的最后一版
+pydantic==1.10.10

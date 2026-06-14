@@ -1,0 +1,17 @@
+digraph G {
+	overlap=scale splines=true
+	edge [fontsize=12]
+	node [fillcolor="#cae6df" shape=circle style=filled]
+	y1 [label=y1]
+	node [shape=box style=""]
+	x1 [label=x1]
+	x2 [label=x2]
+	x3 [label=x3]
+	x4 [label=x4]
+	x5 [label=x5]
+	y1 -> x1 [label=0.644]
+	y1 -> x2 [label="-0.010\np-val: 0.98"]
+	y1 -> x3 [label="0.010\np-val: 0.98"]
+	y1 -> x4 [label="0.019\np-val: 0.98"]
+	y1 -> x5 [label="-0.022\np-val: 0.98"]
+}

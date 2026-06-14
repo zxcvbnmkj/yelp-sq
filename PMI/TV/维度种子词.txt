@@ -1,0 +1,81 @@
+# 有形性 (Tangibles)
+Tangibles = [
+    "equipment", "modem", "router", "cable", "tv", "channel", "box", "phone", "iphone"
+    "store", "technician", "dvr",
+    "internet", "service center","ratingstated", "star", "yelp", "review"
+]
+有形资产=[
+“设备”、“调制解调器”、“路由器”、“电缆”、“电视”、“频道”、“盒子”、“电话”，
+“商店”、“技术人员”、“录像机”，
+“前台”、“客户支持”
+]
+
+
+# 可靠性 (Reliability)
+Reliability = [
+     "provider", "bill", "pay", "problem", "issue",
+    "charge", "account", "tech", "fix", "repair", "return", "contract", "cancel", 
+    "pay", "send", "receive", "first", "ever", "reliable", "accurate",
+    "billing", "credit", "error", "transaction", "history",
+    "charter", "minute", "time","punctual", "emergency", "quality","invoice"
+]
+可靠性=[
+“服务”、“提供商”、“合同”、“账单”、“付款”、“问题”、“发布”，
+“收费”、“账户”、“技术”、“修复”、“修理”、“退货”、“合同”、“取消”，
+“支付”、“发送”、“接收”、“首次”、“有史以来”、“可靠”、“准确”、“准时”，
+“账单”、“信用”、“错误”、“交易”、“历史”、“客户服务”，
+“宪章”
+]
+
+翻译："charter"许可证
+
+# 响应性 (Responsiveness)
+Responsiveness = [
+    "call", "wait", "get", "help", "respond", "answer",
+    "line", "tech", "service", "response", "move",
+    "show", "send", "take", "fix", "issue", "tech", "come", "reach",
+    "contact", "action", "assist", "helpdesk", "support","hire",""maintenance", "delivery", "inspection"
+]
+响应性=[
+“呼叫”、“等待”、“获取”、“帮助”、“响应”、“分钟”、“时间”、“等候时间”、，
+“线路”、“技术支持”、“服务中心”、“响应”、“维修代表”、“移动”，
+“显示”、“发送”、“接受”、“修复”、“问题”、“技术”、“显示”，“来”、“联系”，
+“联系”、“行动”、“小心”、“协助”、“帮助台”、“支持”
+]
+
+
+# 保证性 (Assurance)
+Assurance = [
+    "trust", "reliable", "professional", "confidence", "security", "guarantee", "quality", 
+    "safe", "secure", "honest", "respectful", "experienced", "certified", "licensed", 
+    "reputable","reliability", "accuracy", "satisfaction", "promise",
+    "certification", "support", "feedback", "resolution",
+    "relax", "service", "courteous", "warranty", "unprofessional", "dishonest", "disrespectful"
+]
+保证=[
+“信任”、“可靠”、“专业”、“信心”、“安全”、“保证”、“质量”，
+“安全”、“可靠”、“诚实”、“尊重”、“经验丰富”、“认证”、“许可”，
+“信誉良好”、“服务质量”、“可靠性”、“准确性”、“满意度”、“承诺”，
+“认证”、“支持”、“反馈”、“决议”、“解决时间”、“后续反馈”，
+“客户服务”、“问题解决”
+]
+
+# 移情性 (Empathy)
+Empathy = [
+    "care", "understanding", "respect", "listen", "personalized", "support",
+    "help", "friendly", "kind", "attentive", "responsive", "empatic", "sympathy", 
+    "concern", "needs", "customized",
+    "follow-up", "apologize", "sorry"
+     "appreciation", "genuine", "understanding", "considerate",
+"appeal",  "anticipation", "call", "refund", "complaint","grateful", "recommendation", "miscommunication","experience","like",
+"well","good","help"
+]
+
+同理心=[
+“关怀”、“理解”、“尊重”、“倾听”、“个性化”、“患者”、“支持”，
+“帮助”、“友好”、“善良”、“周到”、“反应迅速”、“热情”、“同情”，
+“关注”、“客户需求”、“定制”、“解决问题”、“服务恢复”，
+“跟进”、“回电”、“道歉”、“表示同情”、“小心行事”，
+“个人接触”、“欣赏”、“真诚”、“理解”、“体贴”，
+“解决问题”
+]

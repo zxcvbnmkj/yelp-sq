@@ -1,0 +1,82 @@
+前100个高频词
+['dog', 'take', 'get', 'go', 'care', 'time', 'vet', 'day', 'pet', 'staff', 'would', 'place', 'love', 'great', 'cat',
+ 'come', 'call', 'say', 'like', 'one', 'back', 'make', 'us', 'know', 'give', 'need', 'tell', 'well', 'always', 'even', 'year',
+  'good', 'dr', 'service', 'also', 'see', 'never', 'animal', 'look', 'home', 'recommend', 'could', 'leave', 'work', 'really',
+  'find', 'use', 'first', 'groom', 'happy', 'bring', 'board', 'want', 'ask', 'dont', 'didnt', 'experience', 'pick', 'much', 'best',
+   'visit', 'friendly', 'two', 'little', 'new', 'walk', 'week', 'im', 'stay', 'puppy', 'price', 'room', 'play', 'hour', 'pup',
+   'owner', 'feel', 'clean', 'people', 'old', 'thing', 'seem', 'think', 'check', 'nice', 'try', 'appointment',
+   'help', 'every', 'treat', 'way', 'another', 'pay', '2', 'sure', 'last', 'area', 'review']
+[“狗”、“拿走”、“得到”、“去”、“照顾”、“时间”、“兽医”、“一天”、“宠物”、“工作人员”、“会”、“地点”、“爱”、“很棒”、“猫”、
+“来”、“呼唤”、“说”、“喜欢”、“有一个”、“回来”、“制造”、“我们”、“知道”、“给予”、“需要”、“告诉”、“好”、“总是”、“甚至”、“年份”、
+“良好”、“医生”、“服务”、“也”、“看”、“永远”，“动物”、“看”、“家”、“推荐”、“可以”、“离开”、“工作”、“真的”、
+“找到”、“使用”、“第一”、“新郎”、“快乐”、“带”、“食宿”、“想要”、“问”、“不”、“没有”、“体验”、“挑选”、“很多”、“最好”、
+“参观”、“友好”、“两个”、“小”、“新”、“散步”、“一周”、“我”、“留下来”、“小狗”、“价格”、“房间”、“玩”、“小时”，“小狗”、“主人”、
+“感觉”、“干净”、“人”、“旧”、“事物”、“自”、“ve”、“似乎”、“思考”、“检查”、“不错”、“尝试”、“预约”、
+“帮助”、“每一个”、“对待”、“方式”、“另一个”，“支付”、“2”、“确定”、“最后”、“区域”、“审核”]
+
+
+主题词
+0，“[‘狗’、‘小狗’、‘狗狗’、‘日托中心’、‘犬舍’、‘宠物’、‘幼犬’、‘幼崽’、‘设施’、‘地点’]”
+1、“[‘室友’、‘美容师’、‘新郎’、‘刮胡子’、‘理发’、‘皮毛’、‘宠物’、‘狗’、‘小狗’]”
+2、“[兽医、兽医、兽医’、医院、医生、宠物、预约、诊所、病人、工作人员]”
+3、“[放松、散步、遛狗、小狗、小狗、宠物、训练师、助行器、训练、行为]”
+4、“[猫、兽医、小猫、医院、小猫、宠物、诊所、预约、医生、急诊]”
+5、“[兽医、医院、诊所、预约、医生、宠物、狗、病人、小狗、医生]”
+6、“[‘狗’、‘兽医’、‘宠物’、‘小狗’、‘日托’、‘犬舍’、‘幼犬’、‘步行’、‘动物’、‘工作人员’]”
+7、“[‘非专业’、‘服务’、‘客户’、‘兽医’、‘预约’、‘宠物’、‘工作人员’、‘狗’、‘护理’、‘呼叫’]”
+8、“[兽医、医院、宠物、狗、医生、预约、诊所、小狗、医生、药物]”
+9、“[猫'、'小猫'、'宠物'、'垃圾'、'房子'、'参观'、'度假'、'庇护所'、'地方'、'护理']”
+10、“[‘马戏团’、‘酒店’、‘赌场’、‘房间’、‘拱廊’、‘雷诺’、‘餐厅’、‘楼层’、‘公园’、‘地方’]”
+11、“[宠物市场、宠物、宠物、商店、商店、食品、狗、猫、动物、鸟]”
+
+
+### 以下第一行都是通用的种子词，下一行的才是该数据集专属的
+
+有形性：
+通用："appearance", "ratingstated", "star", "yelp", "review"
+“外观”、“评级声明”、“明星”、“尖叫”、“评论”
+
+["appearance", "ratingstated", "star", "yelp", "review",
+"staff", "place", "facility", "kennel", "hospital", "clinic", "groomers", "doctor","vet","veterinary","clean","petsmart","store",
+“shop”,"hotel","casino","room","arcade",“restaurant”,“floor”,“park”,“house”,"shelter","behavior","daycare","hour","new"]
+[“工作人员”、“地点”、“设施”、“犬舍”、“医院”、“诊所”、“美容师”、“医生”、兽医（vet和veterinary）、干净、宠物市场、商店、商店、酒店、赌场、房间、商场
+shelter(庇护所)]
+
+
+
+可靠性：
+通用："punctual", "emergency", "reliable", "quality", "history", "invoice", "bill","contract"
+按时、紧急【作用完成时间】、可靠、质量【作业完成质量】、历史记录、发票、账单、合同【服务记录】
+["punctual", "emergency", "reliable", "quality", "history", "invoice", "bill","contract",
+"appointment","care","trust","emergency","help","every","time","great","sure","last"]
+
+emergency急症
+
+
+响应性：
+通用："hire", "service",""maintenance", "delivery", "inspection"
+雇佣、服务、维护、送货、检查
+
+["hire", "service",""maintenance", "delivery", "inspection",
+"appointment",  "call", "care", "walk", "trainer", "train","walker","grooming", "haircut", "shave","visit","vacation","medication",
+"daycare","treat","play","stay"]
+
+
+保证性：
+通用：信赖、放心、服务、礼貌、保修、专业、不诚实、不尊重、闯入【用户对服务公司及其员工的感受】
+["trust", "relax", "service", "courteous", "warranty", "professional", "dishonest", "disrespectful","trespass"]
+
+["trust","relax", "service", "courteous", "warranty", "professional", "dishonest", "disrespectful", "trespass",
+  "care","unprofessional","leash","pay","check","price","really"]
+
+【还有‘价格’】
+ leash放松
+
+
+移情性：
+通用：["appeal", "care", "anticipation", "word", "call", "refund", "complaint","grateful", "recommendation", "miscommunication"]
+用户需求、关怀、期盼、个性化、言辞【为用户考虑的程度】、电话、退款、投诉【措施】愉快、感激、推荐、沟通失误【用户反馈】
+["appeal", "care", "anticipation", "word", "call", "refund", "complaint","grateful", "recommendation", "miscommunication",
+"care", "service", "customer", "appointment", "call", "staff", "recommendation", "grateful","complaint","nice","feel","friendly",
+"experience","recommend","like","love","great","best","good","well","help","treat"
+]
